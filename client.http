@@ -1,0 +1,22 @@
+GET http://localhost:3000/api/products
+
+###
+
+POST http://localhost:3000/api/products
+Content-Type: application/x-www-form-urlencoded
+
+name=Product+A&description=abc123&price=100
+
+###
+
+PATCH   http://localhost:3000/api/products/69ce1899-b806-4504-8ac8-28fbf44ecb77
+Content-Type: application/json
+
+{
+    "name": "Product B",
+    "price": 0
+}
+
+###
+
+DELETE http://localhost:3000/api/products/2982c397-db6b-4e85-bf6e-a2e966fc8229
